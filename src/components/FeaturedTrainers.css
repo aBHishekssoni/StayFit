@@ -1,0 +1,628 @@
+/* Featured Trainers Section */
+.featured-trainers-section {
+  margin-bottom: 40px;
+  padding: 20px 0;
+  background: linear-gradient(135deg, #f5f9f7 0%, #e8f0ed 100%);
+  border-radius: 0;
+  border: none;
+  border-top: 1px solid #d0e0d8;
+  border-bottom: 1px solid #d0e0d8;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+  width: 100vw;
+  position: relative;
+  left: 0;
+}
+
+.featured-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 48px;
+  margin-bottom: 16px;
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.featured-title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Swiper Styles */
+.featured-swiper {
+  padding: 16px 48px 52px !important;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* Navigation Arrows */
+.featured-swiper .swiper-button-next,
+.featured-swiper .swiper-button-prev {
+  color: #1b4332;
+  background: #fff;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 6px 20px rgba(27, 67, 50, 0.2);
+  transition: all 0.3s ease;
+}
+
+.featured-swiper .swiper-button-next:hover,
+.featured-swiper .swiper-button-prev:hover {
+  background: #1b4332;
+  color: #fff;
+  transform: scale(1.1);
+  box-shadow: 0 8px 24px rgba(27, 67, 50, 0.35);
+}
+
+.featured-swiper .swiper-button-next::after,
+.featured-swiper .swiper-button-prev::after {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.featured-swiper .swiper-button-next {
+  right: 56px;
+}
+
+.featured-swiper .swiper-button-prev {
+  left: 56px;
+}
+
+.featured-swiper .swiper-pagination {
+  bottom: 8px !important;
+}
+
+.featured-swiper .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: #ccc;
+  opacity: 1;
+}
+
+.featured-swiper .swiper-pagination-bullet-active {
+  background: #1b4332;
+  width: 20px;
+  border-radius: 4px;
+}
+
+/* Featured Card - Split Layout */
+.featured-card {
+  position: relative;
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(27, 67, 50, 0.2);
+  transition: all 0.35s ease;
+  overflow: hidden;
+  height: 340px;
+  cursor: pointer;
+  display: flex;
+  background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+}
+
+.featured-card:hover {
+  box-shadow: 0 24px 60px rgba(27, 67, 50, 0.35);
+  transform: translateY(-6px);
+}
+
+/* Background Image Section */
+.featured-card-bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 45%;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+.featured-card-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    transparent 60%,
+    rgba(27, 67, 50, 0.8) 85%,
+    #1b4332 100%
+  );
+}
+
+/* Gradient Overlay - hidden in new design */
+.featured-overlay {
+  display: none;
+}
+
+/* Top Badge */
+.featured-top-badge {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  padding: 10px 18px;
+  border-radius: 30px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 4px 16px rgba(255, 107, 53, 0.5);
+  z-index: 2;
+}
+
+/* Rating Badge */
+.featured-rating-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 10px 18px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 18px;
+  color: #d48806;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+}
+
+/* Card Content Layout */
+.featured-card-content {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: 55%;
+  padding: 32px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  z-index: 2;
+}
+
+/* Info Section */
+.featured-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.featured-name {
+  display: block;
+  font-size: 32px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 12px;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.featured-category-tag {
+  font-size: 14px !important;
+  padding: 8px 20px !important;
+  border-radius: 25px !important;
+  margin-bottom: 20px !important;
+  display: inline-block;
+  font-weight: 600 !important;
+}
+
+.featured-stats {
+  display: flex;
+  gap: 16px;
+}
+
+.stat-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.stat-box.price-box {
+  background: rgba(144, 238, 144, 0.15);
+  border-color: rgba(144, 238, 144, 0.25);
+}
+
+.stat-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+}
+
+.stat-value.price {
+  color: #90EE90;
+  font-size: 24px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Action Section */
+.featured-action {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.featured-book-btn {
+  border-radius: 14px !important;
+  font-size: 16px !important;
+  height: 52px !important;
+  padding: 0 36px !important;
+  font-weight: 700 !important;
+  background: linear-gradient(135deg, #f7931e 0%, #ff6b35 100%) !important;
+  border: none !important;
+  box-shadow: 0 6px 20px rgba(247, 147, 30, 0.4) !important;
+  transition: all 0.3s ease !important;
+}
+
+.featured-book-btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 10px 30px rgba(247, 147, 30, 0.5) !important;
+  background: linear-gradient(135deg, #ff6b35 0%, #e85d04 100%) !important;
+}
+
+.view-profile {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.view-profile:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .featured-swiper .swiper-button-next,
+  .featured-swiper .swiper-button-prev {
+    width: 36px;
+    height: 36px;
+  }
+
+  .featured-swiper .swiper-button-next::after,
+  .featured-swiper .swiper-button-prev::after {
+    font-size: 14px;
+  }
+
+  .featured-header {
+    padding: 0 32px;
+  }
+
+  .featured-swiper {
+    padding: 10px 32px 40px !important;
+  }
+
+  .featured-swiper .swiper-button-next {
+    right: 36px;
+  }
+
+  .featured-swiper .swiper-button-prev {
+    left: 36px;
+  }
+
+  .featured-card {
+    height: 320px;
+  }
+
+  .featured-card-bg {
+    width: 40%;
+  }
+
+  .featured-card-content {
+    width: 60%;
+    padding: 24px 28px;
+    gap: 18px;
+  }
+
+  .featured-top-badge {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+
+  .featured-rating-badge {
+    padding: 8px 14px;
+    font-size: 16px;
+  }
+
+  .featured-name {
+    font-size: 24px;
+  }
+
+  .stat-box {
+    padding: 10px 14px;
+  }
+
+  .stat-value {
+    font-size: 16px;
+  }
+
+  .stat-value.price {
+    font-size: 18px;
+  }
+
+  .featured-book-btn {
+    padding: 0 24px !important;
+    font-size: 14px !important;
+    height: 44px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .featured-trainers-section {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    margin-bottom: 30px;
+  }
+
+  .featured-header {
+    padding: 0 24px;
+  }
+
+  .featured-swiper {
+    padding: 10px 24px 40px !important;
+  }
+
+  .featured-swiper .swiper-button-next,
+  .featured-swiper .swiper-button-prev {
+    width: 32px;
+    height: 32px;
+  }
+
+  .featured-swiper .swiper-button-next::after,
+  .featured-swiper .swiper-button-prev::after {
+    font-size: 12px;
+  }
+
+  .featured-swiper .swiper-button-next {
+    right: 28px;
+  }
+
+  .featured-swiper .swiper-button-prev {
+    left: 28px;
+  }
+
+  .featured-card {
+    height: 300px;
+    flex-direction: column;
+  }
+
+  .featured-card-bg {
+    position: absolute;
+    width: 100%;
+    height: 55%;
+    top: 0;
+  }
+
+  .featured-card-bg::after {
+    background: linear-gradient(
+      to bottom,
+      transparent 0%,
+      transparent 50%,
+      rgba(27, 67, 50, 0.9) 80%,
+      #1b4332 100%
+    );
+  }
+
+  .featured-card-content {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    bottom: 0;
+    top: auto;
+    padding: 20px 24px;
+    gap: 12px;
+  }
+
+  .featured-top-badge {
+    top: 12px;
+    left: 12px;
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+
+  .featured-rating-badge {
+    top: 12px;
+    right: 12px;
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  .featured-name {
+    font-size: 20px;
+    margin-bottom: 6px;
+  }
+
+  .featured-category-tag {
+    font-size: 11px !important;
+    padding: 4px 12px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .featured-stats {
+    gap: 8px;
+  }
+
+  .stat-box {
+    padding: 8px 12px;
+    border-radius: 10px;
+  }
+
+  .stat-value {
+    font-size: 14px;
+  }
+
+  .stat-value.price {
+    font-size: 16px;
+  }
+
+  .stat-label {
+    font-size: 9px;
+  }
+
+  .featured-action {
+    gap: 12px;
+  }
+
+  .featured-book-btn {
+    padding: 0 20px !important;
+    font-size: 13px !important;
+    height: 40px !important;
+  }
+
+  .view-profile {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .featured-card {
+    height: 280px;
+  }
+
+  .featured-card-bg {
+    height: 50%;
+  }
+
+  .featured-card-content {
+    padding: 16px 18px;
+    gap: 10px;
+  }
+
+  .featured-top-badge {
+    top: 10px;
+    left: 10px;
+    padding: 5px 10px;
+    font-size: 10px;
+  }
+
+  .featured-top-badge svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .featured-rating-badge {
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+
+  .featured-name {
+    font-size: 18px;
+  }
+
+  .featured-category-tag {
+    font-size: 10px !important;
+    padding: 3px 10px !important;
+    margin-bottom: 8px !important;
+  }
+
+  .featured-stats {
+    gap: 6px;
+  }
+
+  .stat-box {
+    padding: 6px 10px;
+  }
+
+  .stat-box svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .stat-value {
+    font-size: 13px;
+  }
+
+  .stat-value.price {
+    font-size: 15px;
+  }
+
+  .featured-action {
+    gap: 10px;
+  }
+
+  .featured-book-btn {
+    padding: 0 16px !important;
+    font-size: 12px !important;
+    height: 36px !important;
+  }
+
+  .view-profile {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 380px) {
+  .featured-card {
+    height: 260px;
+  }
+
+  .featured-card-content {
+    padding: 14px 16px;
+    gap: 8px;
+  }
+
+  .featured-top-badge {
+    padding: 4px 8px;
+    font-size: 9px;
+  }
+
+  .featured-rating-badge {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+  .featured-name {
+    font-size: 16px;
+  }
+
+  .featured-category-tag {
+    font-size: 9px !important;
+    padding: 2px 8px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .stat-value {
+    font-size: 12px;
+  }
+
+  .stat-label {
+    font-size: 8px;
+  }
+
+  .featured-book-btn {
+    padding: 0 12px !important;
+    font-size: 11px !important;
+    height: 34px !important;
+  }
+
+  .view-profile {
+    font-size: 10px;
+  }
+}
